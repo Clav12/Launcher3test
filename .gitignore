@@ -1,17 +1,32 @@
-db_files
-*.iml
-.project
-.classpath
-.project.properties
-gen/
-tests/stress/gen/
-WallpaperPicker/gen/
-WallpaperPicker/.project.properties
-bin/
-.idea/
+# Gradle files
 .gradle/
-local.properties
-gradle/
 build/
-gradlew*
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*~
+
+# Android
 .DS_Store
+bin/
+gen/
+
+# Backup files
+*.bak
+*.class
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
